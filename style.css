@@ -1586,7 +1586,6 @@ body {
     margin-left: 0;
  }
 
-
     .footer-nav ul li a {
         font-size: 1.125rem;
     }
@@ -1620,6 +1619,5 @@ body {
         width: calc(122 / 375 * 100vw);
         height: auto;
         display: block;
-    }
-    
+    }   
 }
