@@ -31,16 +31,16 @@ body {
     }
 }
 
- .inner {
+ /* .inner {
     max-width: 1080px;
     margin-inline: auto;
- }
+ } */
 
- .header {
+ .header .inner {
     width: 100%;
-    height: 50px;
+    height: calc(50 / 1080 * 100vw);
     background-color: #FFFFFF;
-    padding-inline: max(20px, calc(100px + (100vw - 1080px) / 2));
+    padding-inline: 20px;
     position:fixed;
     top: 0;
     left: 0;
@@ -64,15 +64,18 @@ body {
     align-items: center;
  
  }
+
+
  .header-logo a {
     display: flex;
     align-items: center;
-    gap: 9.51px;
-    height: 50px;
+    gap: calc(9.51 / 1080 * 100vw);
+    height: calc(50 / 1080 * 100vw);
     font-size: 1.127rem;
     font-family: var(--font-eb);
     color: var(--color-main);
     transition: opacity 0.4s;
+    padding-left: calc(80 / 1080 * 100vw);
  }
 
  @media (any-hover: hover) {
@@ -82,28 +85,20 @@ body {
 } 
 
  .asiato-icon {
-    width:25.49px;
-    height: 25px;
+    width: calc(25.49 / 1080 * 100vw);
+    height: calc(24 / 1080 * 100vw);
     object-fit:contain;
  }
 
-@media (max-width: 767px) {
-  .header-logo a {
-     font-size: 1.25rem
-   }
- }
 
- @media (max-width: 375px) {
-    .header-logo a {
-        /* font-size: clamp(8px, calc(18 / 375 * 100vw), 18px); */
-        font-size: 1.125rem;
-        gap: clamp(4px, calc(9.51 / 375 * 100vw), 9.51px);
-    }
 
-    .asiato-icon {
-        width: clamp(8px, calc(25.49 / 375 * 100vw), 25.49px);
-        height: auto;
-    }
+.header-nav {
+    padding-right: calc(80 / 1080 * 100vw);
+}
+
+/* PC用ナビゲーション */
+.header-nav.pc {
+    display: flex;
 }
 
 
@@ -128,6 +123,29 @@ body {
       opacity: 0.7;
    }
  }
+
+ @media screen and (max-width: 767px) {
+
+    .header .inner {
+        height: calc(50 / 375 * 100vw);
+    }
+
+       .header-logo {
+        margin: 0;
+    }
+
+    .header-logo a {
+        padding-left: 0px;
+        font-size: 1.25rem;
+        gap: calc(9.51 / 375 * 100vw);
+        height: calc(50 / 375 * 100vw);
+    }
+
+    .asiato-icon {
+        width: calc(26.49 / 375 * 100vw);
+        height: calc(24 / 375 * 100vw);
+    }
+}
 
 .main-item_imge {
    position: relative;
@@ -253,16 +271,16 @@ body {
     font-size: 1.125rem;
     font-family: var(--font-eb);
     color: var(--color-main);
-    line-height: 33px;
+    line-height: calc(33 / 1080 * 100vw);
 }
 
 .main-overlay-description .asiato1-icon {
     position: absolute;
-    top: 172.99px;
+    top: calc(172.99 / 1080 * 100vw);
     left: calc(920 / 1080 * 100vw);
     display: block;
-    width: 83.75px;
-    height: 77.12px;
+    width: calc(83.75 / 1080 * 100vw);
+    height: calc(77.12 / 1080 * 100vw);
     object-fit: fill;
 }
 
@@ -281,9 +299,9 @@ body {
       height: calc(385 / 375 * 100vw);
    }
    .main-message4 {
-    top: calc(47 / 375 * 100vw);
+        padding-top: calc(49 / 375 * 100vw);
         font-size: 1.5625rem;
-        line-height: 1.5;
+        line-height: 1.4;
    }
   
    .sp-br {
@@ -292,7 +310,7 @@ body {
 
    .main-overlay-text {
     text-align: left;  
-    top: calc(64 / 375 * 100vw);
+    /* padding-top: calc(0 / 375 * 100vw); */
     font-size: 1rem;
     padding-inline: 20px;
     box-sizing: border-box;
@@ -379,7 +397,7 @@ body {
     width: 100%;
     height: auto;
     margin-top: calc(22 / 1080 * 100vw);
-    line-height: 33px;
+    line-height: calc(33 / 1080 * 100vw);
     color: var(--color-main);
     font-size: 1.125rem;
     font-weight: 500;
@@ -390,7 +408,7 @@ body {
     width: 100%;
     height: auto;
     margin-top: calc(22 / 1080 * 100vw);
-    line-height: 33px;
+    line-height: calc(33 / 1080 * 100vw);
     color: var(--color-main);
     font-size: 1.125rem;
     font-weight: 500;
@@ -626,7 +644,7 @@ body {
     width: 100%;
     height: auto;
     margin-top: calc(7 / 1080 * 100vw);
-    line-height: 30px;
+    line-height: calc(30 / 1080 * 100vw);
     color: var(--color-main);
     font-size: 1.0625rem;
     font-weight: 500;
@@ -643,23 +661,24 @@ body {
     }
 
     /* サービスの見出し */
-.service-title {
+ .service-title {
     display: flex;
     align-items: center;
     justify-content: center;
     gap: calc(15.7 / 375 * 100vw);                                             c(16 / 1080 * 100vw);
     color: #505050;
-     calc(25.1 / 375 * 100vw);
-    padding-top: calc(43 / 375 * 100vw);
+     /* calc(25.1 / 375 * 100vw); */
+    padding-top: calc(48 / 375 * 100vw);
     /* line-height: 1.5; */
-    margin-left: 1px;
-    margin-bottom: 45px;
-}
+    margin-left: 3px;
+    /* margin-bottom: 45px; */
+ }
 
     .service-item,
     .service-item1,
     .service-item2 {
         width: 100%;
+        margin-top: -5px;
     }
 
     /* 画像を親要素の幅に合わせる */
@@ -675,7 +694,7 @@ body {
         display: block;
         width: 100%;
         height: auto;
-        margin-top: 10px;
+        margin-top: 15px;
     }
 
     /* 見出し */
@@ -692,11 +711,14 @@ body {
         padding-top: 30px;
     }
 
+    .service-content {
+        padding-top: 3px;
+    }
     /* 説明文 */
     .service-description {
         font-size: 1rem;
         line-height: 1.8;
-        padding-top: 4px;
+        padding-top: 5px;
     }
 
     .service-description1 {
@@ -729,7 +751,7 @@ body {
     gap: calc(20 / 1080 * 100vw);
     color: var(--color-main);
     font-size: 1.5625rem;
-    padding-top: calc(66 / 1080 * 100vw);
+    padding-top: calc(67 / 1080 * 100vw);
     line-height: 1.5;
     margin-bottom: 45px;
 }
@@ -775,9 +797,9 @@ body {
 
 /* 日付 */
 .info-item1 {
-     clamp(12px, calc(17 / 1080 * 100vw), 20px);
+    font-size: clamp(12px, calc(17 / 1080 * 100vw), 20px);
     font-weight:700;
-    line-height: 25px;
+    line-height:calc(25 / 1080 * 100vw);
     color: var(--color-main);
 }
 
@@ -786,18 +808,18 @@ body {
     /* font-size: clamp(13px, calc(20 / 1080 * 100vw), 25px); */
     font-size: 1.25rem;
     font-weight: 700;
-    line-height: 25px;
+    line-height: calc(25 / 1080 * 100vw);
     color: #0D96A0;
     margin-left: calc(25 / 1080 * 100vw);
 }
 
 /* 説明文 */
 .info-item3 {
-    font-size: 1rem;
+    font-size: 1.0625rem;
     font-weight: 500;
-    line-height: 30px;
+    line-height: calc(30 / 1080 * 100vw);
     color: var(--color-main);
-    margin-left: calc(33 / 1080 * 100vw);
+    margin-left: calc(34 / 1080 * 100vw);
 }
 
 /* スマホ：お知らせを縦並びにする */
@@ -812,7 +834,7 @@ body {
 /* お知らせの見出し */
 .notice-title {
     font-size: 1.5625rem;
-    padding-top: calc(43 / 375 * 100vw);
+    padding-top: calc(40 / 375 * 100vw);
     gap: calc(20 / 375 * 100vw);
     padding-left: 5px;
     margin-bottom: calc(42 / 375 * 100vw);
@@ -895,7 +917,7 @@ body {
     gap: calc(20 / 1080 * 100vw);
     color: #505050;
     font-size: 1.5625rem;
-    padding-top: calc(65 / 1080 * 100vw);
+    padding-top: calc(67 / 1080 * 100vw);
     line-height: 1.5;
     margin-bottom: calc(46 / 1080 * 100vw);
 }
@@ -938,11 +960,11 @@ body {
   .access-content2 {
     height: calc(27 / 1080 * 100vw);
     align-items: center;
-    font-size: 1.125rem;
+    font-size: 1.1129rem;
     font-family: var(--font-eb);
     color:  var(--color-main);
     padding-top: calc(15 / 1080 * 100vw);
-    margin-left: calc(-2 / 1080 * 100vw);
+    margin-left: calc(-1 / 1080 * 100vw);
  }
 
    .access-content3 tel-label {
@@ -1142,7 +1164,7 @@ body {
     font-size: 1.0625rem;
     font-family: var(--font-eb);
     color: var(--color-main);
-    line-height: 30px;
+    line-height: calc(30 / 1080 * 100vw);
 }
 
 .contact-form {
@@ -1219,27 +1241,48 @@ body {
 .contact-button {
     display: flex;
     justify-content: center;
+    margin-top: calc(19 / 1080 * 100vw);
 }
 
-.contact-button picture {
-    padding-top: calc(19 / 1080 * 100vw);
-    border: none;
-    background: none;
-    cursor: pointer;
-}
-
-.contact-button img {
-    display: block;
+.contact-button button {
     width: calc(200 / 1080 * 100vw);
-    height: auto;
+    height: calc(50 / 1080 * 100vw);
+
+    display: flex;
+    justify-content: center; /* 左右中央 */
+    align-items: center;     /* 上下中央 */
+
+    padding: 0;
+    border-radius: 10px;      /* 4つの角を丸くする */
+
+    background-color: #0D96A0;
+    color: #FFFFFF;
+
+    font-size: 1.5625rem;
+    cursor: pointer;
+    transition: 0.4s;
 }
+
+@media (any-hover: hover) {
+    .contact-button button:hover {
+        background-color: #FFFFFF;
+        color: #0D96A0;
+    }
+}
+
+.contact-button button:active {
+    background-color: #0D96A0;
+    color: #FFFFFF;
+    border: none;
+}
+
 
 /* スマホ */
 @media screen and (max-width: 767px) {
-    /* お問い合わせ */
-
+ 
+ /* お問い合わせ */
  .section-contact {
-    margin-top: calc(-6 / 375 * 100vw);
+    margin-top: calc(-4 / 375 * 100vw);
     width: 100%;
     min-height: calc(956 / 375 * 100vw);
     background-color: #0D96A01A;
@@ -1247,25 +1290,22 @@ body {
     box-sizing: border-box;
  }
 
-    .contact-button img {
-        width: calc(335 / 375 * 100vw);
-    }
     
     .contact-title {
     gap: calc(20 / 375 * 100vw);
     font-size: 1.5625rem;
-    padding-top: calc(46 / 375 * 100vw);
+    padding-top: calc(43 / 375 * 100vw);
     margin-bottom: 40px;
  }
 
  .contact-text {
     position: relative;
-    top: 0px;
     text-align: left;
     font-weight: 500;
     font-size: 1rem;
     font-family: var(--font-eb);
     color: var(--color-main);
+    line-height: calc(30 / 375 * 100vw);
  }
 
  .contact-form {
@@ -1345,28 +1385,35 @@ body {
  }
 
   /* 送信ボタン */
-  .contact-button {
-    display: flex;
-    justify-content: center;
-    margin-top: calc(40 / 375 * 100vw);
-    padding: 0;
- }
+    .contact-button button {
+        width: calc(335 / 375 * 100vw);
+        height: calc(40 / 375 * 100vw);
+        font-size: 1.28125rem;
+        font-weight: 500;
+        margin-left: -1px;
+        border-radius: 10px;
+        margin-top: 33px;
+        background-color: #0D96A0;
+        color: #FFFFFF;
+        border: none;
+        transition: background-color 0.3s, color 0.3s; 
+    }
 
- .contact-button picture { 
-    padding: 0; 
- }
- .contact-button img {
-    width: calc(335 / 375 * 100vw);
- }
+.contact-button button:active {
+    background-color: #FFFFFF;
+    color: #0D96A0;
+}
+
 } 
 
  /* フッター全体 */
 
 .section-footer {
     width: 100%;
-    height: 280px;
+    height: calc(280 / 1080 * 100vw);
     background-color: #505050;
     padding-inline: calc(20 / 1080 * 100vw);
+    margin-top: 2px;
  }
 
 .footer-sns-sp {
@@ -1379,7 +1426,7 @@ body {
     display: flex;
     flex-direction: column;
     align-items: center;
-    margin-top: 3px;
+    padding-top: 3px;
 }
 
 .footer-nav {
@@ -1429,7 +1476,7 @@ body {
     transform: translateX(-50%);
 
     /* 上下の位置 */
-    bottom: calc(25 / 1080 * 100vw);
+    bottom: calc(30 / 1080 * 100vw);
 
     height: 1px;
     background-color: #FFFFFF;
@@ -1459,6 +1506,7 @@ body {
     font-family: var(--font-eb);
     color: #FFFFFF;
     transition: opacity 0.4s;
+    padding-bottom: calc(3 / 1080 * 100vw);
  }
 
  @media (any-hover: hover) {
@@ -1472,7 +1520,7 @@ body {
     justify-content: center;
     align-items: center;
     gap: calc(12 / 1080 * 100vw);
-    padding-top: calc(8 / 1080 * 100vw);
+    padding-top: calc(6 / 1080 * 100vw);
 }
 
 .sns-x {
@@ -1505,15 +1553,15 @@ body {
  .section-footer {
     width: 100%;
     height: calc(279 / 375 * 100vw);
+    margin-top: -1px;
  }
 
     .footer-nav {
         display: flex;
         flex-direction: column; /* 2段を縦に並べる */
         align-items: center;
-        /* gap: calc(25 / 375 * 100vw); */
 
-        padding-top: calc(58 / 375 * 100vw);
+        padding-top: calc(51 / 375 * 100vw);
         padding-bottom: calc(40 / 375 * 100vw);
     }
     /* ナビゲーション */
@@ -1531,8 +1579,7 @@ body {
         justify-content: center;
         align-items: center;
         gap: calc(20 / 375 * 100vw);
-
-        padding-bottom: calc(19 / 375 * 100vw);
+        padding-bottom: calc(22 / 375 * 100vw);
     }
 
     .footer-nav-row + .footer-nav-row {
@@ -1541,11 +1588,12 @@ body {
 
 
     .footer-nav ul li a {
-        font-size: 1rem;
+        font-size: 1.125rem;
     }
     
     .footer-logo {
     font-size: 1rem;
+    padding-bottom: calc(10 / 375 * 100vw);
     }
 
     .footer-nav::after {
@@ -1557,7 +1605,7 @@ body {
         background-color: #FFFFFF;
         left: 50%;
         transform: translateX(-50%);
-        bottom: calc(25 / 375 * 100vw);
+        bottom: calc(30 / 375 * 100vw);
     }
 
     .footer-sns-sp {
@@ -1565,7 +1613,7 @@ body {
        justify-content: center;
        align-items: center;
        width: 100%;
-       padding-top: calc(40 / 375 * 100vw);
+       padding-top: calc(34 / 375 * 100vw);
     }
 
     .footer-sns-sp img {
