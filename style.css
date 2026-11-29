@@ -8,7 +8,7 @@ html {
     -webkit-text-size-adjust: 100%;
     -webkit-appearance: none;
     word-break:break-all;
-    font-size: calc(100vw / 1080 * 16);
+    font-size: min(16px, calc(100vw / 1080 * 16));
 }
 
 @media screen and (max-width: 767px) {
@@ -31,21 +31,33 @@ body {
     }
 }
 
- /* .inner {
-    max-width: 1080px;
-    margin-inline: auto;
- } */
-
- .header .inner {
+.header {
     width: 100%;
-    height: calc(50 / 1080 * 100vw);
-    background-color: #FFFFFF;
-    padding-inline: 20px;
-    position:fixed;
+    height: 50px;
+    position: fixed;
     top: 0;
     left: 0;
     z-index: 100;
+    background-color: #FFFFFF;
+}
+
+
+ .header .inner {
+    width: 100%;
+    max-width: 1080px;
+    height: min(50px, calc(50 / 1080 * 100vw));
+    /* padding-inline: 20px; */
+    position:fixed;
     box-sizing: border-box;
+    margin-inline: auto;
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #FFFFFF;
+    /* top: 0; */
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 100;
  }
 
 
@@ -55,15 +67,7 @@ body {
    }
  }
 
- .header .inner {
-    width: 100%;
-    /* height: 50px; */
-    margin-inline: auto;
-    display:flex;
-    justify-content: space-between;
-    align-items: center;
- 
- }
+
 
 
  .header-logo a {
@@ -75,7 +79,8 @@ body {
     font-family: var(--font-eb);
     color: var(--color-main);
     transition: opacity 0.4s;
-    padding-left: calc(80 / 1080 * 100vw);
+    /* padding-left: min(80px,calc(80 / 1080 * 100vw)); */
+    padding-left: 100px;
  }
 
  @media (any-hover: hover) {
@@ -93,7 +98,8 @@ body {
 
 
 .header-nav {
-    padding-right: calc(80 / 1080 * 100vw);
+    /* padding-right: min(80px, calc(80 / 1080 * 100vw)); */
+    padding-right: 100px;
 }
 
 /* PC用ナビゲーション */
@@ -149,11 +155,11 @@ body {
 
 .main-item_imge {
    position: relative;
-   margin-top: 23px;
+   margin-top: 48px;
     width: 100%;   
 }
 
-.main-item_imge picture {
+.picture {
     display: block;
     width: 100%;
    
