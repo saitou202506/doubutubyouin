@@ -8,12 +8,13 @@ html {
     -webkit-text-size-adjust: 100%;
     -webkit-appearance: none;
     word-break:break-all;
-    font-size: min(16px, calc(100vw / 1080 * 16));
+    scroll-behavior: smooth;
+    font-size: 10px;
 }
 
 @media screen and (max-width: 767px) {
     html {
-        font-size: calc(100vw / 375 * 16);
+        font-size: calc(100vw / 375 * 10);
     }
 }
 
@@ -21,7 +22,7 @@ body {
     font-family: 'Noto Sans JP', sans-serif;
     font-weight:700;
     color:#505050;
-    font-size: 1.125rem;
+    font-size: 1.8rem;
     letter-spacing: 0;
 }
 
@@ -75,7 +76,7 @@ body {
     align-items: center;
     gap: calc(9.51 / 1080 * 100vw);
     height: calc(50 / 1080 * 100vw);
-    font-size: 1.127rem;
+    font-size: 1.8032rem;
     font-family: var(--font-eb);
     color: var(--color-main);
     transition: opacity 0.4s;
@@ -118,7 +119,7 @@ body {
     display: flex;
     height: 50px;
     align-items: center;
-    font-size: 0.875rem;
+    font-size: 1.4rem;
     font-family: var(--font-eb);
     color:  var(--color-main);
     transition: opacity 0.4s;
@@ -142,7 +143,7 @@ body {
 
     .header-logo a {
         padding-left: 0px;
-        font-size: 1.25rem;
+        font-size: 2rem;
         gap: calc(9.51 / 375 * 100vw);
         height: calc(50 / 375 * 100vw);
     }
@@ -194,7 +195,7 @@ body {
     top: calc(23 / 210 * 100%);
     left: calc(99 / 492 * 100%);
     align-items: center;
-    font-size: 1.5625rem;
+    font-size: 2.5rem;
     font-family: var(--font-eb);
     color:  var(--color-main);
 }
@@ -204,7 +205,7 @@ body {
     top: calc(67 / 210 * 100%);
     left: calc(99 / 492 * 100%);
     align-items: center;
-    font-size: 2.5rem;
+    font-size: 4rem;
     line-height: 1.5;
     font-family: var(--font-eb);
     color: #0D96A0;
@@ -233,7 +234,7 @@ body {
     top: calc(18 / 148 * 100%);
     left: calc(20 / 311 * 100%);
     align-items: center;
-    font-size: 1.25rem;
+    font-size: 2rem;
  }
 
  .main-message2 {
@@ -241,7 +242,7 @@ body {
     top: calc(54 / 148 * 100%);
     left: calc(20 / 311 * 100%);
     align-items: center;
-    font-size: 1.875rem;
+    font-size: 3rem;
     line-height: 1.3;
  }
 
@@ -265,7 +266,7 @@ body {
     position: relative;
     padding-top: 63px;
     text-align: center;
-    font-size: 1.875rem;
+    font-size: 30rem;
     font-family: var(--font-eb);
     color: #0D96A0;
 }
@@ -274,7 +275,7 @@ body {
     position: relative;
     top: 18px;
     text-align: center;
-    font-size: 1.125rem;
+    font-size: 1.8rem;
     font-family: var(--font-eb);
     color: var(--color-main);
     line-height: calc(33 / 1080 * 100vw);
@@ -306,7 +307,7 @@ body {
    }
    .main-message4 {
         padding-top: calc(49 / 375 * 100vw);
-        font-size: 1.5625rem;
+        font-size: 2.5rem;
         line-height: 1.4;
    }
   
@@ -317,7 +318,7 @@ body {
    .main-overlay-text {
     text-align: left;  
     /* padding-top: calc(0 / 375 * 100vw); */
-    font-size: 1rem;
+    font-size: 1.6rem;
     padding-inline: 20px;
     box-sizing: border-box;
     line-height: calc(30.1 / 375 * 100vw);
@@ -353,7 +354,7 @@ body {
     justify-content: center;
     gap: calc(20 / 1080 * 100vw);
     color: #505050;
-    font-size: 1.5625rem;
+    font-size: 2.5rem;
     padding-top: calc(64 / 1080 * 100vw);
     line-height: 1.5;
 }
@@ -395,7 +396,7 @@ body {
 .strength-heading1,
 .strength-heading2 {
     color: var(--color-main);
-    font-size: 1.375rem;
+    font-size: 2.2rem;
     font-weight: 700;
 }
 
@@ -405,7 +406,7 @@ body {
     margin-top: calc(22 / 1080 * 100vw);
     line-height: calc(33 / 1080 * 100vw);
     color: var(--color-main);
-    font-size: 1.125rem;
+    font-size: 1.8rem;
     font-weight: 500;
 }
 
@@ -416,7 +417,7 @@ body {
     margin-top: calc(22 / 1080 * 100vw);
     line-height: calc(33 / 1080 * 100vw);
     color: var(--color-main);
-    font-size: 1.125rem;
+    font-size: 1.8rem;
     font-weight: 500;
 }
 
@@ -474,7 +475,7 @@ body {
     /* justify-content: center; */
     gap: calc(20.49 / 375 * 100vw);
     color: #505050;
-    font-size: 1.5625rem;
+    font-size: 2.5rem;
     padding-top: calc(49 / 375 * 100vw);
     /* line-height: 1.5; */
     margin-bottom: 40px;
@@ -530,7 +531,7 @@ body {
 
  .strength-heading {
     color: var(--color-main);
-    font-size: 1.25rem;
+    font-size: 2rem;
     font-weight: 700;
     text-align: center;
     padding-top: 10px;
@@ -546,7 +547,7 @@ body {
 
  .strength-heading1 {
     color: var(--color-main);
-    font-size: 1.25rem;
+    font-size: 2rem;
     font-weight: 700;
     padding-top: 11px;
     text-align: center;
@@ -554,7 +555,7 @@ body {
 
  .strength-heading2 {
     color: var(--color-main);
-    font-size: 1.25rem;
+    font-size: 2rem;
     font-weight: 700;
     padding-top: 15px;
     text-align: center;
@@ -567,7 +568,7 @@ body {
         width: 100%;
         height: auto;
         margin-top: 8px;
-        font-size: 1rem;
+        font-size: 1.6rem;
         line-height: 1.85;
         box-sizing: border-box;
     }
@@ -592,7 +593,7 @@ body {
     justify-content: center;
     gap: calc(16 / 1080 * 100vw);
     color: #505050;
-    font-size: 1.5625rem;
+    font-size: 2.5rem;
     padding-top: calc(64 / 1080 * 100vw);
     margin-bottom: 47px;
 }
@@ -634,7 +635,7 @@ body {
 .service-heading1,
 .service-heading2 {
     color: var(--color-main);
-    font-size: 1.25rem;
+    font-size: 2rem;
     font-weight: 700;
     text-align: center;
     padding-top: 15px;
@@ -652,7 +653,7 @@ body {
     margin-top: calc(7 / 1080 * 100vw);
     line-height: calc(30 / 1080 * 100vw);
     color: var(--color-main);
-    font-size: 1.0625rem;
+    font-size: 1.7rem;
     font-weight: 500;
 }
 
@@ -705,14 +706,14 @@ body {
 
     /* 見出し */
     .service-heading {
-        font-size: 1.25rem;
+        font-size: 2rem;
         text-align: center;
         padding-top: 20px;
     }
 
     .service-heading1,
     .service-heading2 {
-        font-size: 1.25rem;
+        font-size: 2rem;
         text-align: center;
         padding-top: 30px;
     }
@@ -722,20 +723,20 @@ body {
     }
     /* 説明文 */
     .service-description {
-        font-size: 1rem;
+        font-size: 1.6rem;
         line-height: 1.8;
         padding-top: 5px;
     }
 
     .service-description1 {
-        font-size: 1rem;
+        font-size: 1.6rem;
         line-height: 1.8;
         padding-top: 7px;
     }
 
 
     .service-description2 {
-        font-size: 1rem;
+        font-size: 1.6rem;
         line-height: 1.9;
         padding-top: 5px;
     }
@@ -756,7 +757,7 @@ body {
     justify-content: center;
     gap: calc(20 / 1080 * 100vw);
     color: var(--color-main);
-    font-size: 1.5625rem;
+    font-size: 2.5rem;
     padding-top: calc(67 / 1080 * 100vw);
     line-height: 1.5;
     margin-bottom: 45px;
@@ -812,7 +813,7 @@ body {
 /* タイトル */
 .info-item2 {
     /* font-size: clamp(13px, calc(20 / 1080 * 100vw), 25px); */
-    font-size: 1.25rem;
+    font-size: 2rem;
     font-weight: 700;
     line-height: calc(25 / 1080 * 100vw);
     color: #0D96A0;
@@ -821,7 +822,7 @@ body {
 
 /* 説明文 */
 .info-item3 {
-    font-size: 1.0625rem;
+    font-size: 1.7rem;
     font-weight: 500;
     line-height: calc(30 / 1080 * 100vw);
     color: var(--color-main);
@@ -839,7 +840,7 @@ body {
 
 /* お知らせの見出し */
 .notice-title {
-    font-size: 1.5625rem;
+    font-size: 2.5rem;
     padding-top: calc(40 / 375 * 100vw);
     gap: calc(20 / 375 * 100vw);
     padding-left: 5px;
@@ -862,14 +863,14 @@ body {
 
         /* 日付 */
     .info-item1 {
-        font-size: 1.0625rem;
+        font-size: 1.7rem;
         line-height: calc(25 / 375 * 100vw);
         margin-top: calc(10 / 375 * 100vw);
     }
 
         /* タイトル */
     .info-item2 {
-        font-size: 1.25rem;
+        font-size: 2rem;
         line-height: calc(25 / 375 * 100vw);
         margin-left: 0;
         padding-top: calc(2  / 375 * 100vw);
@@ -877,7 +878,7 @@ body {
 
         /* 説明文 */
     .info-item3 {
-        font-size: 1rem;
+        font-size: 1.6rem;
         line-height: calc(24 / 375 * 100vw);
         margin-left: 0;
         padding-top: calc(6 / 375 * 100vw);
@@ -922,7 +923,7 @@ body {
     justify-content: center;
     gap: calc(20 / 1080 * 100vw);
     color: #505050;
-    font-size: 1.5625rem;
+    font-size: 2.5rem;
     padding-top: calc(67 / 1080 * 100vw);
     line-height: 1.5;
     margin-bottom: calc(46 / 1080 * 100vw);
@@ -958,7 +959,7 @@ body {
  .access-content1 {
     height: calc(33 / 1080 * 100vw);
     align-items: center;
-    font-size: 1.375rem;
+    font-size: 2.2rem;
     font-family: var(--font-eb);
     color:  var(--color-main);
  }
@@ -966,7 +967,7 @@ body {
   .access-content2 {
     height: calc(27 / 1080 * 100vw);
     align-items: center;
-    font-size: 1.1129rem;
+    font-size: 1.78064rem;
     font-family: var(--font-eb);
     color:  var(--color-main);
     padding-top: calc(15 / 1080 * 100vw);
@@ -976,7 +977,7 @@ body {
    .access-content3 tel-label {
     height: calc(27 / 1080 * 100vw);
     align-items: center;
-    font-size: 1.125rem;
+    font-size: 1.8rem;
     font-family: var(--font-eb);
     color:  var(--color-main);
  }
@@ -989,12 +990,12 @@ body {
 }
 
 .tel-label {
-    font-size: 1.1125rem;
+    font-size: 1.78rem;
     color:  var(--color-main);
 }
 
 .tel-number {
-    font-size: 1.5625rem;
+    font-size: 2.5rem;
     font-weight: bold;
     color: #0D96A0;
 
@@ -1002,7 +1003,7 @@ body {
 
 .access-content4{
     height: calc(27 / 1080 * 100vw);
-    font-size: 1.1rem;
+    font-size: 1.76rem;
     color:  var(--color-main);
     padding-top: calc(28 / 1080 * 100vw);
 }
@@ -1010,7 +1011,7 @@ body {
 .access-content5 {
     position: relative;
     height: calc(80 / 1080 * 100vw);
-    font-size: 1.1125rem;
+    font-size: 1.78rem;
     padding-top: calc(69 / 1080 * 100vw);
     line-height: calc(40 / 1080 * 100vw);
     padding-left: calc(4 / 1080 * 100vw);
@@ -1049,7 +1050,7 @@ body {
 
  /* アクセスの見出し */
 .access-title {
-    font-size: 1.5625rem;
+    font-size: 2.5rem;
     padding-top: calc(41 / 375 * 100vw);
     gap: calc(20 / 375 * 100vw);
     padding-left: 0px;
@@ -1081,13 +1082,13 @@ body {
 
 .access-content1 {
     height: calc(33 / 375 * 100vw);
-    font-size: 1.375rem;
+    font-size: 2.2rem;
     padding-top: calc(10 / 375 * 100vw);
  }
 
   .access-content2 {
     height: calc(24 / 375 * 100vw);
-    font-size: 1rem;
+    font-size: 1.6rem;
     font-weight: 500;
     padding-top: calc(22 / 375 * 100vw);
  }
@@ -1098,12 +1099,12 @@ body {
  }
 
  .tel-label {
-    font-size: 0.99375rem;
+    font-size: 1.59rem;
  }
 
  .tel-number {
     height: calc(40 / 375 * 100vw);
-    font-size: 1.5625rem;
+    font-size: 2.5rem;
     padding-left: calc(2 / 375 * 100vw);
     margin-top: calc(-3 / 375 * 100vw);
 
@@ -1111,7 +1112,7 @@ body {
 
  .access-content4 {
     height: calc(27 / 375 * 100vw);
-    font-size: 1rem;
+    font-size: 1.6rem;
     font-weight: 500;
     padding-top: calc(24 / 375 * 100vw);
  }
@@ -1119,7 +1120,7 @@ body {
  .access-content5 {
     /* position: relative; */
     height: calc(60 / 375 * 100vw);
-    font-size: 1rem;
+    font-size: 1.6rem;
     font-weight: 500;
     padding-top: calc(50 / 375 * 100vw);
     line-height: calc(30 / 375 * 100vw);
@@ -1156,7 +1157,7 @@ body {
     justify-content: center;
     gap: calc(20 / 1080 * 100vw);
     color: var(--color-main);
-    font-size: 1.5625rem;
+    font-size: 2.5rem;
     padding-top: calc(65 / 1080 * 100vw);
     line-height: 1.5;
     margin-bottom: 24px;
@@ -1167,7 +1168,7 @@ body {
     top: 0px;
     text-align: center;
     font-weight: 500;
-    font-size: 1.0625rem;
+    font-size: 1.7rem;
     font-family: var(--font-eb);
     color: var(--color-main);
     line-height: calc(30 / 1080 * 100vw);
@@ -1187,14 +1188,14 @@ body {
     gap: 0;
     align-items: center;
     /* margin-bottom: calc(25 / 1080 * 100vw); */
-    font-size: 1.25rem;
+    font-size: 2rem;
     padding-top: 0;
     width: calc(100% - (100 / 1080 * 100vw));
 }
 
 /* 左側の項目名 */
 .contact-item label {
-    font-size: 1.25rem;
+    font-size: 2rem;
     text-align: left;
     color: var(--color-main);
     padding-left: calc(100 / 1080 * 100vw);
@@ -1214,7 +1215,7 @@ body {
 
 /* 左側の項目名 */
 .contact-item1 label {
-    font-size: 1.25rem;
+    font-size: 2rem;
     text-align: left;
     color: var(--color-main);
     padding-left: calc(100 / 1080 * 100vw);
@@ -1264,7 +1265,7 @@ body {
     background-color: #0D96A0;
     color: #FFFFFF;
 
-    font-size: 1.5625rem;
+    font-size: 2.5rem;
     cursor: pointer;
     transition: 0.4s;
 }
@@ -1299,7 +1300,7 @@ body {
     
     .contact-title {
     gap: calc(20 / 375 * 100vw);
-    font-size: 1.5625rem;
+    font-size: 2.5rem;
     padding-top: calc(43 / 375 * 100vw);
     margin-bottom: 40px;
  }
@@ -1308,7 +1309,7 @@ body {
     position: relative;
     text-align: left;
     font-weight: 500;
-    font-size: 1rem;
+    font-size: 1.6rem;
     font-family: var(--font-eb);
     color: var(--color-main);
     line-height: calc(30 / 375 * 100vw);
@@ -1334,7 +1335,7 @@ body {
  /* 左側の項目名 */
  .contact-item label {
     width:100%;
-    font-size: 1.125rem;
+    font-size: 1.8rem;
     text-align: left;
     padding: 0;
     margin-top: calc(-6 / 375 * 100vw);
@@ -1370,7 +1371,7 @@ body {
 
  /* 左側の項目名 */
  .contact-item1 label {
-    font-size: 1.125rem;
+    font-size: 1.8rem;
     text-align: left;
     /* color: var(--color-main); */
     /* padding-left: calc(100 / 375 * 100vw); */
@@ -1394,7 +1395,7 @@ body {
     .contact-button button {
         width: calc(335 / 375 * 100vw);
         height: calc(40 / 375 * 100vw);
-        font-size: 1.28125rem;
+        font-size: 20.5rem;
         font-weight: 500;
         margin-left: -1px;
         border-radius: 10px;
@@ -1492,7 +1493,7 @@ body {
     display: flex;
     height: calc(33 / 1080 * 100vw);
     align-items: center;
-    font-size: 1.25rem;
+    font-size: 2rem;
     font-family: var(--font-eb);
     color: #FFFFFF;
     transition: opacity 0.4s;
@@ -1508,7 +1509,7 @@ body {
     display: flex;
     align-items: center;
     height: calc(33 / 1080 * 100vw);
-    font-size: 1.25rem;
+    font-size: 2rem;
     font-family: var(--font-eb);
     color: #FFFFFF;
     transition: opacity 0.4s;
@@ -1593,11 +1594,11 @@ body {
  }
 
     .footer-nav ul li a {
-        font-size: 1.125rem;
+        : 1.8rem;
     }
     
     .footer-logo {
-    font-size: 1rem;
+    font-size: 1.6rem;
     padding-bottom: calc(10 / 375 * 100vw);
     }
 
